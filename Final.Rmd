@@ -29,3 +29,8 @@ This is Hannah. Not sure what is going on.
 ## Discussion
 
 We have learnt something about \acr{Rmd}.
+
+```{r}
+word_count()
+
+```
