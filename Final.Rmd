@@ -1,6 +1,6 @@
 ---
 title: "Final"
-author: "Hannah, Joseph, Margaret"
+author: "Hannah, Joseph, Margaret, Salwa"
 date: "Version 2026"
 output:
   bookdown::html_document2:
